@@ -1,0 +1,412 @@
+{
+  "period": "2026-12-05_06",
+  "generated_at": "2026-12-04T16:28:45+09:00",
+  "events": [
+    {
+      "event_id": "evt_20261205_chatgpt_078c60d6dbe3",
+      "title": "縄文たき火まつり",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～15:00",
+      "venue": "東京都埋蔵文化財センター 遺跡庭園「縄文の村」",
+      "city": "多摩市",
+      "price": "無料",
+      "target": "どなたでも",
+      "reservation": "事前申込不要・現地受付",
+      "category": "歴史・体験",
+      "description": "たき火と学芸員による遺跡・植物解説。荒天時は主催者のお知らせを確認。",
+      "official_url": "https://tomaibun.jp/event/post-267.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://tomaibun.jp/event/post-267.html",
+        "https://www.tomaibun.jp/opening.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_2e59d859902a",
+      "title": "京王パラアート展2026 缶バッジ製作体験",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～15:30",
+      "venue": "多摩動物公園駅 駅前広場",
+      "city": "日野市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "混雑時は整理券を配布する場合あり",
+      "category": "工作・アート",
+      "description": "パラアートを下地に色を塗り、缶バッジを作る。",
+      "official_url": "https://www.keio.co.jp/news/update/news_release/news_release2026/pdf/nr20261112_keioparaart2026.pdf#page=3",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.keio.co.jp/news/update/news_release/news_release2026/pdf/nr20261112_keioparaart2026.pdf#page=3"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_13cf42eb9afa",
+      "title": "はちっこキッチン フェスタ in 給食センター寺田",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～14:30",
+      "venue": "八王子市学校給食センター寺田",
+      "city": "八王子市",
+      "price": "給食メニュー100～270円",
+      "target": "－",
+      "reservation": "来場は事前申込不要。アートプレートは総合案内で当日受付",
+      "category": "食育・体験",
+      "description": "学校給食の人気メニューを販売し、食育ゲームやアートプレートづくりを行う。",
+      "official_url": "https://www.city.hachioji.tokyo.jp/event/002/p034602.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.hachioji.tokyo.jp/event/002/p034602.html",
+        "https://kosodate.city.hachioji.tokyo.jp/mokuteki/shiritai/kosodateshientool/3703.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_ba491c86f4cb",
+      "title": "ともフェス2026（すべての人がともに生きるフェスティバル）",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～16:30",
+      "venue": "関戸公民館（ヴィータ・コミューネ）",
+      "city": "多摩市",
+      "price": "入場無料",
+      "target": "－",
+      "reservation": "映画などは当日先着。体験の一部は要事前申込",
+      "category": "地域・学び",
+      "description": "映画上映、トーク、展示、ソーシャルサーカスなどの体験。",
+      "official_url": "https://www.city.tama.lg.jp/kenkofukushi/danjyo/josei/1021469.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.tama.lg.jp/kenkofukushi/danjyo/josei/1021469.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_05fd46e5d5a7",
+      "title": "インクルーシブ防災訓練＆キッズ防災2026",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～12:00",
+      "venue": "秋留台公園 バラ園横特設会場",
+      "city": "あきる野市",
+      "price": "無料",
+      "target": "大人・子ども",
+      "reservation": "－",
+      "category": "防災・体験",
+      "description": "通報、放水、煙、地震の体験など。雨天中止。",
+      "official_url": "https://www.tokyo-park.or.jp/park/akirudai/news/2026/2026_5.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.tokyo-park.or.jp/park/akirudai/news/2026/2026_5.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_74bc87592a32",
+      "title": "GIANTS HOMETOWN fes 2026 supported by 共立メンテナンス",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "10:00～12:00／13:00～16:00",
+      "venue": "ジャイアンツタウンスタジアム",
+      "city": "稲城市",
+      "price": "無料",
+      "target": "午前は連携7市の在住・在学・在勤者。午後・各企画の対象は公式ページ参照",
+      "reservation": "一部は当日受付・定員超過時に抽選",
+      "category": "スポーツ・体験",
+      "description": "選手なりきり体験や、野球の仕事を学べる企画。",
+      "official_url": "https://tokyo-giants-town.yomiuriland.com/event/2026/12/hometown-fes2026.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://tokyo-giants-town.yomiuriland.com/event/2026/12/hometown-fes2026.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_21fc2b28e36d",
+      "title": "八王子署 冬のTOKYO交通安全キャンペーン",
+      "event_dates": [
+        "2026-12-05"
+      ],
+      "time": "11:00～13:00",
+      "venue": "えきまえテラス",
+      "city": "八王子市",
+      "price": "－",
+      "target": "－",
+      "reservation": "事前申込不要",
+      "category": "交通安全・体験",
+      "description": "一日警察署長による交通安全啓発。雨天中止。",
+      "official_url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/hachioji/about_ps/nenmatsu_campaign.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/hachioji/about_ps/nenmatsu_campaign.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_3f29e98e359b",
+      "title": "Sippo Festa（しっぽフェスタ）2026 冬",
+      "event_dates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "各日10:00～16:00",
+      "venue": "国営昭和記念公園 みどりの文化ゾーン ゆめひろば",
+      "city": "立川市",
+      "price": "入場無料。一部企画有料",
+      "target": "－",
+      "reservation": "企画による",
+      "category": "動物・体験",
+      "description": "ペットの飼育マナーや保護活動を学べる体験型イベント。",
+      "official_url": "https://www.showakinen-koen.jp/event/76869/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.showakinen-koen.jp/event/76869/",
+        "https://sippofesta.com/"
+      ]
+    },
+    {
+      "event_id": "evt_20261205_chatgpt_e77401ff8c73",
+      "title": "中村紅雅 書道パフォーマンスと実演販売",
+      "event_dates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "time": "各日11:00／15:30",
+      "venue": "府中けやきテラス",
+      "city": "府中市",
+      "price": "観覧無料。色紙販売は有料",
+      "target": "－",
+      "reservation": "予約不要",
+      "category": "アート・実演",
+      "description": "書家のライブ書道。実演後に色紙を販売する。",
+      "official_url": "https://theart.acf-tokyo.com/2026/35",
+      "image_url": "",
+      "evidence_urls": [
+        "https://theart.acf-tokyo.com/2026/35"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_0e14bbd3eeda",
+      "title": "第7回ぶんじふれあい市",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:30～14:30",
+      "venue": "国分寺市立第一中学校",
+      "city": "国分寺市",
+      "price": "－",
+      "target": "－",
+      "reservation": "－",
+      "category": "地域・体験",
+      "description": "地元商店や団体が出店し、紙芝居やフリースタイルフットボールなどを実施。",
+      "official_url": "https://www.city.kokubunji.tokyo.jp/business/keizai/1035537/1038244.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.kokubunji.tokyo.jp/business/keizai/1035537/1038244.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_52584f58bb54",
+      "title": "防災フェスタ2026",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:00～14:00",
+      "venue": "小金井公園 いこいの広場",
+      "city": "小金井市",
+      "price": "－",
+      "target": "－",
+      "reservation": "－",
+      "category": "防災・体験",
+      "description": "消防や自治体などが出展し、防災ウォークラリーを行う。雨天中止。",
+      "official_url": "https://www.tokyo-park.or.jp/park/koganei/news/2026/12_6_2026.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.tokyo-park.or.jp/park/koganei/news/2026/12_6_2026.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_c063d4773bd9",
+      "title": "収穫祭",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:00～14:30",
+      "venue": "野山北・六道山公園 里山民家",
+      "city": "武蔵村山市",
+      "price": "無料。飲食ブースは有料",
+      "target": "－",
+      "reservation": "直接会場へ",
+      "category": "自然・地域",
+      "description": "里山民家で収穫を祝う催し。混雑時は入場待ちの場合あり。雨天中止。",
+      "official_url": "https://sayamaparks.com/event/event-4181/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://sayamaparks.com/event/event-4181/"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_d440025c4d46",
+      "title": "第17回プレ錦まつり",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:00～15:00",
+      "venue": "錦学習館",
+      "city": "立川市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "工作の一部は事前申込制",
+      "category": "工作・地域",
+      "description": "東京学芸大学の学生が企画。モノレール工作や地域の学びを組み合わせた催し。",
+      "official_url": "https://www.city.tachikawa.lg.jp/event/e-kouza/1028609.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.tachikawa.lg.jp/event/e-kouza/1028609.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_9cc8d1a8534a",
+      "title": "クリスマスを切り紙アートで楽しく盛り上げよう！",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "13:30～16:00",
+      "venue": "矢川プラス 多目的ルーム（小）",
+      "city": "国立市",
+      "price": "中学生以下300円、高校生以上500円",
+      "target": "未就学児から大人まで",
+      "reservation": "予約不要",
+      "category": "工作・アート",
+      "description": "好みの素材を選び、切り紙でクリスマスを表現する。",
+      "official_url": "https://fuchu-planet.jp/organizations/148/activities/2230",
+      "image_url": "",
+      "evidence_urls": [
+        "https://fuchu-planet.jp/organizations/148/activities/2230"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_c365e9cf19c2",
+      "title": "コナマロ 色鉛筆ワークショップ",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:00～21:00（企画全体）",
+      "venue": "府中市市民活動センタープラッツ 第一会議室B",
+      "city": "府中市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "予約不要",
+      "category": "工作・アート",
+      "description": "動植物の色鉛筆画を展示し、当日は色鉛筆で自由に描く体験も開催。",
+      "official_url": "https://theart.acf-tokyo.com/2026/38",
+      "image_url": "",
+      "evidence_urls": [
+        "https://theart.acf-tokyo.com/2026/38"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_5ac696cf36be",
+      "title": "ハンドベル＆吹奏楽 クリスマススペシャルコンサート",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "11:00／12:30／14:00／15:30",
+      "venue": "グランデュオ立川 4F もりのアトリエ",
+      "city": "立川市",
+      "price": "－",
+      "target": "－",
+      "reservation": "混雑状況により観覧エリアの案内を制限する場合あり",
+      "category": "音楽",
+      "description": "午前はハンドベル、午後は管楽器のアンサンブル。",
+      "official_url": "https://www.granduo.jp/tachikawa/events/events-30103/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.granduo.jp/tachikawa/events/events-30103/"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_c5ed2e14e85f",
+      "title": "財団どこでもステージ「五月会クリスマスコンサート」",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "13:30開演（13:00開場）",
+      "venue": "西立川児童会館",
+      "city": "立川市",
+      "price": "無料",
+      "target": "未就学児入場可",
+      "reservation": "申込不要。約50名先着、定員超過時は立見の場合あり",
+      "category": "音楽",
+      "description": "Lily Saxophone Quartetによるクリスマスコンサート。",
+      "official_url": "https://www.tachikawa-chiikibunka.or.jp/a22-20261206/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.tachikawa-chiikibunka.or.jp/a22-20261206/"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_21ed9bdfdbb4",
+      "title": "わらのカメづくり教室",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "13:00～15:00",
+      "venue": "府中市郷土の森博物館 ふるさと体験館",
+      "city": "府中市",
+      "price": "1,000円、博物館入場料別",
+      "target": "小学5年生以上（未満は保護者同伴）",
+      "reservation": "11月18日から電話受付、先着10人。空き状況未確認",
+      "category": "工作・文化",
+      "description": "わらを使ってカメを作る。",
+      "official_url": "https://www.fuchu-cpf.or.jp/museum/event/1000080/1007166.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.fuchu-cpf.or.jp/museum/event/1000080/1007166.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_5cce69aec04a",
+      "title": "かんたん工作室「鏡のクリスマスカード」",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "11:30～12:30／14:10～15:10",
+      "venue": "コニカミノルタ サイエンスドーム",
+      "city": "八王子市",
+      "price": "100円、入館料別",
+      "target": "4歳～中学生（小学3年生以下は保護者同伴）",
+      "reservation": "各回12組、当日10:00から工作券を先着販売",
+      "category": "工作・科学",
+      "description": "鏡を使ってクリスマスカードを作る。",
+      "official_url": "https://kosodate.city.hachioji.tokyo.jp/mokuteki/shiritai/kosodateshientool/3703.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://kosodate.city.hachioji.tokyo.jp/mokuteki/shiritai/kosodateshientool/3703.html",
+        "https://www.city.hachioji.tokyo.jp/contents/kouhou/001/p037691_d/fil/koho1115.pdf#page=3"
+      ]
+    },
+    {
+      "event_id": "evt_20261206_chatgpt_e919c1bacaf5",
+      "title": "第12回 南口防災フェア",
+      "event_dates": [
+        "2026-12-06"
+      ],
+      "time": "10:00～15:00",
+      "venue": "立川南駅下プロムナード・立川駅南口臨時自転車駐輪場",
+      "city": "立川市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "－",
+      "category": "防災・体験",
+      "description": "消防などの関係機関が参加する市民向け防災イベント。",
+      "official_url": "https://tokyo-tachikawa.org/event/18173/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://tokyo-tachikawa.org/event/18173/"
+      ]
+    }
+  ]
+}
