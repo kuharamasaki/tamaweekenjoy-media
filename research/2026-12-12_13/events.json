@@ -1,0 +1,414 @@
+{
+  "period": "2026-12-12_13",
+  "generated_at": "2026-12-05T16:34:56+09:00",
+  "events": [
+    {
+      "event_id": "evt_20261212_chatgpt_1fd445d10ef2",
+      "title": "第1回 八王子サイエンス・デイ",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "11:00～15:00",
+      "venue": "桑都の杜",
+      "city": "八王子市",
+      "price": "無料",
+      "target": "どなたでも（特に小学生）",
+      "reservation": "－",
+      "category": "科学・体験",
+      "description": "工学院大学や協賛企業による体験型の科学教室。",
+      "official_url": "https://hachioji-school.ed.jp/yamde/download/document/18795823?tm=20261109181241#page=1",
+      "image_url": "",
+      "evidence_urls": [
+        "https://hachioji-school.ed.jp/yamde/download/document/18795823?tm=20261109181241#page=1"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_f6bd3c9e86b5",
+      "title": "上柚木公園インクルーシブ広場おひろめ会",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "10:00～15:00",
+      "venue": "上柚木公園だれでも遊べる広場",
+      "city": "八王子市",
+      "price": "無料",
+      "target": "どなたでも",
+      "reservation": "－",
+      "category": "公園・体験",
+      "description": "新しい遊具のおひろめ。お絵描き、音遊び、落ち葉プールや演奏。雨天中止。",
+      "official_url": "https://www.city.hachioji.tokyo.jp/event/011/p037591.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.hachioji.tokyo.jp/event/011/p037591.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_02a8cc81f7fc",
+      "title": "コミュニティ運動会（新町文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "9:20受付、10:00競技開始",
+      "venue": "栄町体育館",
+      "city": "府中市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "当日会場受付",
+      "category": "スポーツ",
+      "description": "地域の運動会。11:45閉会式予定。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shinmachi/unndoukai.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shinmachi/unndoukai.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_4a41fb580d7e",
+      "title": "クリスマスの集い（住吉文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "14:00～16:00",
+      "venue": "住吉文化センター",
+      "city": "府中市",
+      "price": "無料",
+      "target": "府中市民の3歳～小学生（未就学児は保護者同伴）",
+      "reservation": "12/2から申込、先着100人",
+      "category": "季節行事",
+      "description": "－",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/sumiyoshi/kurisumasunotudoisumiyoshi.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/sumiyoshi/kurisumasunotudoisumiyoshi.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_6bb8be012eb2",
+      "title": "クリスマスの集い（武蔵台文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "10:00～11:20",
+      "venue": "武蔵台文化センター",
+      "city": "府中市",
+      "price": "無料",
+      "target": "府中市在住の3歳～小学生（未就学児は保護者同伴）",
+      "reservation": "12/11まで窓口で先着受付",
+      "category": "季節行事",
+      "description": "－",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/Xmasnotsudoi.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/Xmasnotsudoi.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_125cdd4ac00f",
+      "title": "クリスマス会（紅葉丘文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "14:00～15:00",
+      "venue": "紅葉丘文化センター 2階講堂",
+      "city": "府中市",
+      "price": "無料",
+      "target": "小学生以下の府中市民（未就学児は保護者同伴）",
+      "reservation": "定員に達し受付終了",
+      "category": "季節行事",
+      "description": "小学生以下対象のお菓子配布など。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/christmas.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/christmas.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_b2bed7d77dff",
+      "title": "クリスマスの集い（是政文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "9:30～12:00（予定）",
+      "venue": "是政文化センター",
+      "city": "府中市",
+      "price": "無料",
+      "target": "小学生の府中市民",
+      "reservation": "抽せん結果発表済み",
+      "category": "季節行事",
+      "description": "クイズ、ゲーム、工作、芝居。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/koremasa/kurisumasunotudoikoremasa.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/koremasa/kurisumasunotudoikoremasa.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_f8b354142012",
+      "title": "クリスマスの集い（白糸台文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "10:00～11:30",
+      "venue": "白糸台文化センター 2階大広間",
+      "city": "府中市",
+      "price": "無料",
+      "target": "満2歳以上の未就学児と保護者",
+      "reservation": "申込期間11/13～18",
+      "category": "季節行事",
+      "description": "小学生以上のきょうだいは入場不可。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shiraitodai/shiraito-christmas.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shiraitodai/shiraito-christmas.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_278addd316eb",
+      "title": "大根収穫体験（紅葉丘文化センター）",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "9:00～10:30の間に5回",
+      "venue": "府中市若松町3丁目35番地の3の畑",
+      "city": "府中市",
+      "price": "無料",
+      "target": "中学生以下の府中市民",
+      "reservation": "12/8まで事前申込",
+      "category": "自然・体験",
+      "description": "大根の収穫体験。天候により12/13へ順延。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/daikonshukaku.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/daikonshukaku.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_aa4d779c19d7",
+      "title": "ケイハチクリスマスマーケット2026",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "10:00～16:00",
+      "venue": "東京たま未来メッセ 展示室ABCD",
+      "city": "八王子市",
+      "price": "入場無料",
+      "target": "－",
+      "reservation": "－",
+      "category": "マルシェ・体験",
+      "description": "クリスマス用品や食べ物、ワークショップなど。",
+      "official_url": "https://www.tamaskc.metro.tokyo.lg.jp/jastice-outside/event/459/detail.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.tamaskc.metro.tokyo.lg.jp/jastice-outside/event/459/detail.html",
+        "https://k8syoutenkai.sakura.ne.jp/christmas/"
+      ]
+    },
+    {
+      "event_id": "evt_20261213_chatgpt_e55b860fd40e",
+      "title": "くにたちマルシェ2026",
+      "event_dates": [
+        "2026-12-13"
+      ],
+      "time": "10:00～14:00",
+      "venue": "谷保第三公園",
+      "city": "国立市",
+      "price": "－",
+      "target": "－",
+      "reservation": "－",
+      "category": "地域・マルシェ",
+      "description": "地元産の農産物や花の直売、飲食出店。",
+      "official_url": "https://www.city.kunitachi.tokyo.jp/soshiki/Dept06/Div06/Sec03/gyomu/0486/9934.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.kunitachi.tokyo.jp/soshiki/Dept06/Div06/Sec03/gyomu/0486/9934.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_c7eaa7576202",
+      "title": "第18回WaiWaiフェスティバル",
+      "event_dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "12/12 10:00～17:00、12/13 10:00～16:00",
+      "venue": "府中市市民活動センタープラッツ、フォーリス、けやき並木通り",
+      "city": "府中市",
+      "price": "入場無料",
+      "target": "－",
+      "reservation": "催しごとに公式案内を確認",
+      "category": "地域・体験",
+      "description": "コンサート、福祉作業所の製品販売、障害者スポーツ体験など。",
+      "official_url": "https://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html",
+        "https://machidukuri-fuchu.jp/mc-events/%E7%AC%AC18%E5%9B%9E-waiwai%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB/"
+      ]
+    },
+    {
+      "event_id": "evt_20261213_chatgpt_6de0e7371d76",
+      "title": "超特大かるた大会",
+      "event_dates": [
+        "2026-12-13"
+      ],
+      "time": "10:00受付、10:30開会、16:00閉会式",
+      "venue": "ジャイアンツタウンスタジアム メイングラウンド",
+      "city": "稲城市",
+      "price": "無料",
+      "target": "子どもから大人まで",
+      "reservation": "事前受付終了。当日参加可",
+      "category": "地域・体験",
+      "description": "午前は稲城かるたの同時参加人数で記録に挑戦。午後はチームで大きなかるたに挑戦。",
+      "official_url": "https://www.city.inagi.tokyo.jp/area/shimin/event_detail.php?serial_no=71",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.inagi.tokyo.jp/area/shimin/event_detail.php?serial_no=71"
+      ]
+    },
+    {
+      "event_id": "evt_20261213_chatgpt_67cc3d619af1",
+      "title": "稲城市ボッチャ大会",
+      "event_dates": [
+        "2026-12-13"
+      ],
+      "time": "9:30～12:00（9:00受付）",
+      "venue": "野村不動産いなぎアリーナ メインアリーナ",
+      "city": "稲城市",
+      "price": "－",
+      "target": "小学生以上。代表者は稲城市在住・在勤・在学",
+      "reservation": "申込受付終了",
+      "category": "スポーツ",
+      "description": "初心者も対象のボッチャ大会。",
+      "official_url": "https://www.city.inagi.tokyo.jp/event/sports/1010847.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.city.inagi.tokyo.jp/event/sports/1010847.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261213_chatgpt_1167a0963129",
+      "title": "クリスマスコンサート イン ガスミュージアム",
+      "event_dates": [
+        "2026-12-13"
+      ],
+      "time": "14:00～15:00（13:30開場）",
+      "venue": "ガスミュージアム くらし館1F",
+      "city": "小平市",
+      "price": "無料",
+      "target": "－",
+      "reservation": "満席につき受付終了",
+      "category": "音楽",
+      "description": "小平市少年少女合唱団と錦城高等学校室内楽部が出演。",
+      "official_url": "https://www.gasmuseum.jp/blog/20261111-2/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://www.gasmuseum.jp/blog/20261111-2/"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_81e9705dcda6",
+      "title": "ところざわサクラタウン クリスマスマルシェ",
+      "event_dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "11:00～17:00（予定）",
+      "venue": "ところざわサクラタウン 中央広場・SAKU-Lab",
+      "city": "所沢市",
+      "price": "入場無料",
+      "target": "親子",
+      "reservation": "企画ごとに公式案内を確認",
+      "category": "マルシェ・工作",
+      "description": "親子ワークショップ、キッチンカーなど。13日は地域の公式キャラクターが登場。",
+      "official_url": "https://tokorozawa-sakuratown.com/event_categories/christmasmarche2026.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://tokorozawa-sakuratown.com/event_categories/christmasmarche2026.html"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_bbca524e34a7",
+      "title": "第1回 ロハスパーク武蔵村山",
+      "event_dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "10:00～17:00",
+      "venue": "イオンモールむさし村山 つむぐひろば",
+      "city": "武蔵村山市",
+      "price": "－",
+      "target": "家族向け",
+      "reservation": "－",
+      "category": "マルシェ・体験",
+      "description": "ドリームフェスタと同時開催。工作、遊具、パフォーマンスなど。",
+      "official_url": "https://lohas-park.jp/info/kiji6304/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://lohas-park.jp/info/kiji6304/",
+        "https://lohas-park.jp/event/kiji6048/"
+      ]
+    },
+    {
+      "event_id": "evt_20261213_chatgpt_534c671a6853",
+      "title": "里山キッズ探検隊～落ち葉かき＆生きもの探し♪～",
+      "event_dates": [
+        "2026-12-13"
+      ],
+      "time": "10:00～14:30",
+      "venue": "野山北・六道山公園 里山民家",
+      "city": "武蔵村山市",
+      "price": "無料",
+      "target": "5歳～小学生と保護者",
+      "reservation": "受付終了",
+      "category": "自然・体験",
+      "description": "落ち葉かきと生きもの探し。雨天中止。",
+      "official_url": "https://sayamaparks.com/event/event-4261/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://sayamaparks.com/event/event-4261/"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_4a649bc3c025",
+      "title": "パルテノン大通りマルシェ",
+      "event_dates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": "10:00～16:00",
+      "venue": "多摩センター駅前 パルテノン大通り",
+      "city": "多摩市",
+      "price": "－",
+      "target": "－",
+      "reservation": "－",
+      "category": "マルシェ",
+      "description": "手づくり品などのマルシェ。13日は青森県イベントとのコラボ。",
+      "official_url": "https://tmc-dx.org/area/parthenon_oodoori_marche.html",
+      "image_url": "",
+      "evidence_urls": [
+        "https://tmc-dx.org/area/parthenon_oodoori_marche.html",
+        "https://ssl.formman.com/form/pc/N3hCjeVYuTYyTsjk/"
+      ]
+    },
+    {
+      "event_id": "evt_20261212_chatgpt_fe74a14f6ff7",
+      "title": "立川サンタリレーマラソン",
+      "event_dates": [
+        "2026-12-12"
+      ],
+      "time": "－",
+      "venue": "国営昭和記念公園（受付はうんどう広場）",
+      "city": "立川市",
+      "price": "親子ペア1組3,980円ほか",
+      "target": "種目により5歳以上・親子・家族など",
+      "reservation": "事前エントリー",
+      "category": "スポーツ",
+      "description": "サンタの衣装で走る大会。リレー、親子ペア、子ども向けミニマラソン。",
+      "official_url": "https://gsrun.jp/santarelay/",
+      "image_url": "",
+      "evidence_urls": [
+        "https://gsrun.jp/santarelay/"
+      ]
+    }
+  ]
+}
